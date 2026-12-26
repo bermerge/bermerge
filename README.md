@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+  <img src="profile.svg" width="100%" alt="Hello, I'm Bermet! Data analytics, statistics and machine learning. Toolbox: Python, SQL, PostgreSQL, Pandas, FastAPI and Git." />
+</div>
 
-<!--
-**bermerge/bermerge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ♡ About me
 
-Here are some ideas to get you started:
+I'm interested in data analytics and machine learning. I enjoy finding patterns in data and turning them into clear, useful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✧ Learning & exploring
+
+- Statistical analysis and data visualization
+- ETL pipelines and Apache Airflow
+- Machine learning fundamentals
+
+### ♡ GitHub activity
+
+[Explore my contributions ↗](https://github.com/bermerge#js-contribution-activity-description)
+
+<div align="center">
+  <sub>Curiosity, code & a little pink ♡</sub>
+</div>
